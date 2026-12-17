@@ -1,0 +1,17 @@
+body{
+    background-color: black;
+    color:red;
+    text-align:center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+button{
+    background-color:black;
+    border-width:0px;
+    transition: 0.3s ease;
+}
+button:hover{
+    transform: scale(1.05);
+}
+img{
+    width: 1200px;
+}
