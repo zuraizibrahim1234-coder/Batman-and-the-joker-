@@ -1,0 +1,27 @@
+body{
+    background-color: black;
+    place-content:center;
+    text-align: center;
+    color: beige;
+ 
+}
+a:link{
+    color: green;
+}
+a:visited{
+    color: green;
+}
+a:hover{
+    color: yellow;
+}
+button{
+    color:black;
+    background-color:purple;
+    border-color: purple;
+    border-radius: 10px;
+}
+button:hover{
+    color:white;
+    background-color:brown;
+    border-color: brown;
+}
